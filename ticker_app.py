@@ -31,7 +31,7 @@ CFG, TXT = HERE / "ticker-settings.json", HERE / "ticker.txt"
 ICON = Path(__file__).resolve().parent / "icon.png"
 
 # ---- footer details: edit these ----
-CREDITS = "Created by Chris, Geographe Tech Support"
+CREDITS = "Created by Chris Lane @ LGStools.com"
 WEBSITE = "https://lgstools.com"
 DONATE = "https://buymeacoffee.com/chrislane"
 
